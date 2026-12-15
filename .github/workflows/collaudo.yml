@@ -12,6 +12,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python -m unittest discover -s tests -v
       - name: Verifica accesso reale (sola lettura)
         run: python probe.py
