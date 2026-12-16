@@ -70,6 +70,24 @@ jobs:
         if: steps.state.outputs.ready == 'true'
         with:
           path: site
+      - name: Attendi disponibilità artefatto Pages
+        if: steps.state.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          for attempt in 1 2 3 4 5 6 7 8; do
+            if count=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" -f name=github-pages --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length'); then
+              if [ "$count" = "1" ]; then
+                echo "Artefatto Pages disponibile."
+                exit 0
+              fi
+            fi
+            echo "Artefatto non ancora disponibile (tentativo $attempt/8)."
+            if [ "$attempt" != "8" ]; then sleep 10; fi
+          done
+          echo "::error::Artefatto Pages non visibile dopo i tentativi. Archivio salvato; pubblicazione rinviata."
+          exit 1
       - name: Pubblica versione aggiornata
         if: steps.state.outputs.ready == 'true'
         uses: actions/deploy-pages@v4
