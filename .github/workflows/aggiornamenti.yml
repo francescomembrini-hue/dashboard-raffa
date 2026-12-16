@@ -1,0 +1,76 @@
+name: Raffa - aggiornamenti automatici
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0,30 * * * *'
+permissions:
+  contents: write
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Controlla inizializzazione archivio
+        id: state
+        shell: bash
+        run: |
+          if [ -f data/gare.json ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "seed=false" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "seed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "seed=false" >> "$GITHUB_OUTPUT"
+            echo "Archivio non inizializzato: attendere il primo avvio manuale."
+          fi
+      - name: Recupera archivio validato iniziale
+        if: steps.state.outputs.seed == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: anteprima-dashboard-raffa
+          path: seed
+          run-id: 49771018837
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        if: steps.state.outputs.ready == 'true'
+        with:
+          python-version: '3.12'
+      - if: steps.state.outputs.ready == 'true'
+        run: pip install -r requirements.txt
+      - name: Aggiorna archivio e genera pagina
+        if: steps.state.outputs.ready == 'true'
+        run: python -u aggiorna.py
+      - name: Conserva archivio persistente
+        if: steps.state.outputs.ready == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/gare.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Aggiorna archivio gare Raffa"
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+        if: steps.state.outputs.ready == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.state.outputs.ready == 'true'
+        with:
+          path: site
+      - name: Pubblica versione aggiornata
+        if: steps.state.outputs.ready == 'true'
+        uses: actions/deploy-pages@v4
+        id: deployment
