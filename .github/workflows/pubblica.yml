@@ -1,0 +1,59 @@
+name: Raffa - pubblica dashboard
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Recupera anteprima validata del 16 dicembre
+        uses: actions/download-artifact@v4
+        with:
+          name: anteprima-dashboard-raffa
+          path: validated
+          run-id: 49771018837
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verifica archivio e prepara pagina
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("validated")
+          report = json.loads((p / "validazione.json").read_text(encoding="utf-8"))
+          archive = json.loads((p / "gare.json").read_text(encoding="utf-8"))
+          assert not report["errori"] and not report["id_v9_assenti"], "Validazione non superata"
+          assert report["gare"] == len(archive["gare"]) == 252
+          assert report["gare_passate_con_tabellone"] == 55
+          assert report["godiasco"]["result"]
+          past = [r for r in archive["gare"] if r["end"] < archive["aggiornato"][:10] and not r["result"]]
+          for r in past:
+              print("GARA SENZA TABELLONE:", r["id"], r["name"], r["source"])
+          html = (p / "Dashboard_Raffa_anteprima.html").read_text(encoding="utf-8")
+          assert "__ARCHIVIO_JSON__" not in html and 'id="archive"' in html
+          html = html.replace("Anteprima · Archivio FIB acquisito:", "Archivio FIB acquisito:")
+          html = html.replace("Anteprima di collaudo, non ancora aggiornata automaticamente.", "Prima pubblicazione: aggiornamento automatico non ancora attivo.")
+          out = Path("site")
+          out.mkdir(exist_ok=True)
+          (out / "index.html").write_text(html, encoding="utf-8")
+          print("Pagina pronta:", report["gare"], "gare,", report["con_tabellone"], "tabelloni")
+          PY
+      - name: Configura GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Prepara sito
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Pubblica
+        id: deployment
+        uses: actions/deploy-pages@v4
