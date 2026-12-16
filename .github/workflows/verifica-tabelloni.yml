@@ -12,4 +12,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - name: Verifica cache e Aggiorna su Godiasco
+        run: python -u verifica_aggiornamento.py
       - run: python -u verifica_tabelloni.py
