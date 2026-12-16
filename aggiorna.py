@@ -36,8 +36,7 @@ def merge(old,new):
             if k in prev and not changed:r[k]=prev[k]
         if prev.get("result") and not r["result"]:
             r["result"]=prev["result"];r["board_health"]="Link conservato; da verificare"
-        r.setdefault("final_verified",False)
-        if changed:r["final_verified"]=False
+        r["final_verified"]=bool(prev.get("final_verified")) and not changed
         r["last_seen"]=datetime.now(TZ).isoformat()
         r.pop("not_seen",None)
         previous[rid]=r
@@ -88,7 +87,7 @@ def main():
     checked=set();board_errors=0;changes=0
     for r in rows:
         if not r.get("result"):continue
-        if not (r["id"] in recent_ids or daily_links or r.get("board_health")=="Da verificare"):continue
+        if not (r["id"] in recent_ids or daily_links or (boards_due and r.get("board_health")=="Da verificare")):continue
         if client.blocked:break
         try:
             soup=client.get(fresh(r["result"]))
