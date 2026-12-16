@@ -67,7 +67,9 @@ def fields(s):
         if ":" in line:
             a,b=line.split(":",1)
             if label(a) in LABELS and clean(b):result.setdefault(label(a),clean(b))
-    for tr in s.select("tr"):
+    for tr in s.find_all(["h1","h2","h3","h4","h5","h6","tr"]):
+        if label(tr.get_text(" ",strip=True)) in ("risultati","classifica finale","risultati della gara"):break
+        if tr.name!="tr":continue
         cells=tr.find_all(["td","th"],recursive=False)
         if len(cells)>=2:
             k=label(cells[0].get_text(" ",strip=True))
