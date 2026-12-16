@@ -33,6 +33,9 @@ def idof(u):
 def links(s,base):
     for a in s.select("a[href]"):
         u=urljoin(base,a["href"])
+        p=urlsplit(u)
+        if p.scheme=="http" and p.hostname in ("www.federbocce.it","federbocce.it") and "fibitabelloni" in p.path:
+            u=urlunsplit(("https",p.netloc,p.path,p.query,p.fragment))
         if allowed(u):yield a,u
 def canonical(u):
     p=urlsplit(u)
