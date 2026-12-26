@@ -1592,7 +1592,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7ecc2c820d7b26601cb61228e6a4c64067a247e7bfec6715a1a916799a3130b2",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-22T17:13:22.988645+01:00",
       "last_seen": "2026-12-25T08:03:17.816361+01:00"
@@ -1616,7 +1616,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "f33c7f7b117ea8dc3a4fecb70b10bf85dd69033dd3ca9553dd7b39bf9736ee81",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T19:19:17.578761+01:00",
       "last_seen": "2026-12-25T08:03:17.816363+01:00"
@@ -1640,7 +1640,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "017add152cc30a4c3b0ff88f0edc57fdd88b965bb18f7787de032733bf0c60ec",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T19:19:17.578761+01:00",
       "last_seen": "2026-12-25T08:03:17.816365+01:00"
@@ -1664,7 +1664,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "c8c756cb05900ad13865444ac0038f0b01e84495309cc8c5eb74b7cb13254681",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "last_seen": "2026-12-25T08:03:17.816367+01:00"
     },
@@ -1707,7 +1707,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "35633ff2c56e9fce4df6ff6e95cfcfc44a90045729eb1729ef50a0784e515bea",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "last_seen": "2026-12-25T08:03:17.816370+01:00"
     },
@@ -1730,7 +1730,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "35633ff2c56e9fce4df6ff6e95cfcfc44a90045729eb1729ef50a0784e515bea",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "last_seen": "2026-12-25T08:03:17.816371+01:00"
     },
@@ -1753,7 +1753,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "d58e41e8c5c156737d5fa7e203467ce1a68c62a337039267270ffa2724d0aa34",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T19:34:39.191299+01:00",
       "last_seen": "2026-12-25T08:03:17.816373+01:00"
@@ -1777,7 +1777,7 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "4efd185a89f34edf55b38533b08a16596d3b0ad67ec298ccc9867ca583cbd0a6",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T21:30:30.435524+01:00",
       "last_seen": "2026-12-25T08:03:17.816375+01:00"
@@ -1801,7 +1801,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "54b59e16e1d8b191bcc970eacda728125a8c2b046094256d0bbb3e902f4bd68c",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "last_seen": "2026-12-25T08:03:17.816377+01:00"
     },
@@ -1844,7 +1844,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ca8d8eb2c72f8975dbbfcaa70a350f9d351d9d5b428acf670490d00ad0c93df5",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T19:34:39.191299+01:00",
       "last_seen": "2026-12-25T08:03:17.816380+01:00"
@@ -1868,7 +1868,7 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "5d06f89de1541290b0dc90c894c803f5d3cdb5b3499eb5f9146d062de9ace73e",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T19:34:39.191299+01:00",
       "last_seen": "2026-12-25T08:03:17.816382+01:00"
@@ -1892,7 +1892,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "71eca73a342bde70937a9e38de64e76cb15649a32b385c24c96abe354393237f",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T20:31:08.342530+01:00",
       "last_seen": "2026-12-25T08:03:17.816384+01:00"
@@ -1936,7 +1936,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "0c41f6da06d7126c2146a4e89fd5e8c3f28d8dbc8520a99d6cc2d1761c2d4fdb",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T17:13:27.503332+01:00",
       "last_seen": "2026-12-25T08:03:17.816387+01:00"
@@ -1960,7 +1960,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "6184eb0796af64bd9eff35d823dc55c54e7c480c4554c89819e3d2b113ebd6f7",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T00:25:44.866137+01:00",
       "last_seen": "2026-12-25T08:03:17.816389+01:00"
@@ -1984,7 +1984,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "65fb201d65efe529e202107ddb96448b80cc651b845003d917c75c0212506be6",
-      "board_checked": "2026-12-26T00:55:10.795259+01:00",
+      "board_checked": "2026-12-26T01:28:30.181630+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T20:22:34.161501+01:00",
       "last_seen": "2026-12-25T08:03:17.816390+01:00"
@@ -5910,9 +5910,9 @@
       "calendario": "2026-12-25"
     },
     "tabelloni": "2026-12-25T18:03:32.922162+01:00",
-    "risultati": "2026-12-26T00:55:10.795259+01:00",
+    "risultati": "2026-12-26T01:28:30.181630+01:00",
     "link": "2026-12-25T07:44:20.069000+01:00",
-    "ultimo_tentativo": "2026-12-26T00:55:10.795259+01:00",
+    "ultimo_tentativo": "2026-12-26T01:28:30.181630+01:00",
     "errori": [],
     "note": [
       "Verifica definitiva della classifica non ancora validata: le gare recenti restano monitorate."
