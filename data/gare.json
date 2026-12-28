@@ -1936,7 +1936,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "0c41f6da06d7126c2146a4e89fd5e8c3f28d8dbc8520a99d6cc2d1761c2d4fdb",
-      "board_checked": "2026-12-28T17:38:02.495080+01:00",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T17:13:27.503332+01:00",
       "last_seen": "2026-12-28T08:10:34.446536+01:00"
@@ -1960,7 +1960,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "6184eb0796af64bd9eff35d823dc55c54e7c480c4554c89819e3d2b113ebd6f7",
-      "board_checked": "2026-12-28T17:38:02.495080+01:00",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T00:25:44.866137+01:00",
       "last_seen": "2026-12-28T08:10:34.446539+01:00"
@@ -1984,7 +1984,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "65fb201d65efe529e202107ddb96448b80cc651b845003d917c75c0212506be6",
-      "board_checked": "2026-12-28T17:38:02.495080+01:00",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T20:22:34.161501+01:00",
       "last_seen": "2026-12-28T08:10:34.446542+01:00"
@@ -2008,7 +2008,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "91bc647d21e3fbd25c2290df4cc60296f4247b63cb24a6db81f536f6a59c5f2f",
-      "board_checked": "2026-12-28T17:38:02.495080+01:00",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-27T20:56:29.610650+01:00",
       "last_seen": "2026-12-28T08:10:34.446546+01:00"
@@ -2032,7 +2032,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "77076a3b8990c22be4d8585e02d94069c547a0158764d28db2590dfc1abb5ae3",
-      "board_checked": "2026-12-28T17:38:02.495080+01:00",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-27T20:11:36.146167+01:00",
       "last_seen": "2026-12-28T08:10:34.446549+01:00"
@@ -2095,10 +2095,13 @@
       "category": "A",
       "characteristics": "8 - A - Individuale",
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823670.html?spec=R&calendario=27",
-      "result": "",
+      "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823670",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446557+01:00"
+      "last_seen": "2026-12-28T08:10:34.446557+01:00",
+      "board_health": "Raggiungibile",
+      "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00"
     },
     {
       "id": "3823671",
@@ -2115,10 +2118,13 @@
       "category": "B",
       "characteristics": "16 - B - Individuale",
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823671.html?spec=R&calendario=27",
-      "result": "",
+      "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823671",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446559+01:00"
+      "last_seen": "2026-12-28T08:10:34.446559+01:00",
+      "board_health": "Raggiungibile",
+      "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00"
     },
     {
       "id": "3823672",
@@ -2135,10 +2141,13 @@
       "category": "C",
       "characteristics": "16 - C - Individuale",
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823672.html?spec=R&calendario=27",
-      "result": "",
+      "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823672",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446561+01:00"
+      "last_seen": "2026-12-28T08:10:34.446561+01:00",
+      "board_health": "Raggiungibile",
+      "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00"
     },
     {
       "id": "3823673",
@@ -2155,10 +2164,13 @@
       "category": "D",
       "characteristics": "8 - D - Individuale",
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823673.html?spec=R&calendario=27",
-      "result": "",
+      "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823673",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446564+01:00"
+      "last_seen": "2026-12-28T08:10:34.446564+01:00",
+      "board_health": "Raggiungibile",
+      "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
+      "board_checked": "2026-12-28T18:34:28.540138+01:00"
     },
     {
       "id": "3822999",
@@ -5950,20 +5962,20 @@
   "aggiornamenti": {
     "calendario": "2026-12-28T08:10:34.439648+01:00",
     "tentativi": {
-      "tabelloni": "2026-12-28 08",
+      "tabelloni": "2026-12-28 18",
       "link": "2026-12-28",
       "calendario": "2026-12-28"
     },
-    "tabelloni": "2026-12-28T09:19:15.594533+01:00",
-    "risultati": "2026-12-28T17:38:02.495080+01:00",
+    "tabelloni": "2026-12-28T18:34:28.540138+01:00",
+    "risultati": "2026-12-28T18:34:28.540138+01:00",
     "link": "2026-12-28T07:51:59.963239+01:00",
-    "ultimo_tentativo": "2026-12-28T17:38:02.495080+01:00",
+    "ultimo_tentativo": "2026-12-28T18:34:28.540138+01:00",
     "errori": [],
     "note": [
       "Verifica definitiva della classifica non ancora validata: le gare recenti restano monitorate."
     ],
     "recenti": 6,
-    "tabelloni_controllati": 5,
+    "tabelloni_controllati": 9,
     "variazioni": 0
   }
 }
