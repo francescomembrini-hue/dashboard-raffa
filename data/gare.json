@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T08:10:34.439648+01:00",
+  "aggiornato": "2026-12-29T07:33:49.250612+01:00",
   "gare": [
     {
       "id": "3822539",
@@ -20,9 +20,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ec633c6e2c12c497d90d7cea9b72c305524ff51596ecd4f503304c9b795bf39a",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446241+01:00"
+      "last_seen": "2026-12-29T07:33:49.255334+01:00"
     },
     {
       "id": "3823017",
@@ -43,9 +43,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "a006930e1a6a334735d18b9b683f13ee1881660905999ffde1bb56d8d2491ce2",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446255+01:00"
+      "last_seen": "2026-12-29T07:33:49.255346+01:00"
     },
     {
       "id": "3822439",
@@ -66,9 +66,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "771a549eca35112bd7180db00e98c36f308696ee64c7e330c447ae4cbc87c8b8",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446261+01:00"
+      "last_seen": "2026-12-29T07:33:49.255349+01:00"
     },
     {
       "id": "3821996",
@@ -89,9 +89,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "af98a0fda1a30bd606c6abdb969462c2a9760c4cbe5eeda7eada2a4ee41cf2de",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446264+01:00"
+      "last_seen": "2026-12-29T07:33:49.255352+01:00"
     },
     {
       "id": "3821904",
@@ -112,9 +112,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "22c56d27ef1976c5fbc34b93a52316cf44354ec7f8fb0da10010a53924636769",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446268+01:00"
+      "last_seen": "2026-12-29T07:33:49.255354+01:00"
     },
     {
       "id": "3822477",
@@ -135,9 +135,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "6e886dabfb05275c3c513ce35b055297961ae737845409b0a4df54c2a6b2a9f9",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446271+01:00"
+      "last_seen": "2026-12-29T07:33:49.255356+01:00"
     },
     {
       "id": "3822480",
@@ -158,9 +158,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "c262f2876702f2c0afe27906828d501619ef6e0de6524e4aa508a8fc2eebb10c",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446274+01:00"
+      "last_seen": "2026-12-29T07:33:49.255358+01:00"
     },
     {
       "id": "3822257",
@@ -181,9 +181,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "e6bfb814c777c3b8434057d3534e729d1930b27c2d8c2b4ba84184478a2fce40",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446277+01:00"
+      "last_seen": "2026-12-29T07:33:49.255360+01:00"
     },
     {
       "id": "3822258",
@@ -204,9 +204,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "8b963c7882c1ab7c3cb95c3a560ecd25a46501dacb26a92d6ed3f0b0d115e80a",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446280+01:00"
+      "last_seen": "2026-12-29T07:33:49.255361+01:00"
     },
     {
       "id": "3823331",
@@ -227,9 +227,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7498a185de7aac9fb6c000cd40899141739796671e28114262ccb8bd885afb3e",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446283+01:00"
+      "last_seen": "2026-12-29T07:33:49.255363+01:00"
     },
     {
       "id": "3823332",
@@ -250,9 +250,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7498a185de7aac9fb6c000cd40899141739796671e28114262ccb8bd885afb3e",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446286+01:00"
+      "last_seen": "2026-12-29T07:33:49.255365+01:00"
     },
     {
       "id": "3823194",
@@ -273,9 +273,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "3f3f94de39c68da27b57867597aab1571a15e07e6e6b59efa0f6438fe7875b36",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446289+01:00"
+      "last_seen": "2026-12-29T07:33:49.255367+01:00"
     },
     {
       "id": "3822585",
@@ -296,9 +296,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "5e84df67f8e7c510ccfe249e86abcdcc3fd8bba59f590d94b64110a5aa82b8af",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446292+01:00"
+      "last_seen": "2026-12-29T07:33:49.255368+01:00"
     },
     {
       "id": "3822586",
@@ -319,9 +319,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "b48b341b476bc9c50c0df7366d8a9fa7aef1830bb5e61d93e03f552dc64411e7",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446295+01:00"
+      "last_seen": "2026-12-29T07:33:49.255370+01:00"
     },
     {
       "id": "3822898",
@@ -342,9 +342,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "1dc66980fbf58bf9afbd13d15d8ef45246c13c4f5977eaeaf403e5b348c64329",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446298+01:00"
+      "last_seen": "2026-12-29T07:33:49.255372+01:00"
     },
     {
       "id": "3823635",
@@ -365,9 +365,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "b722307854cdc9931a1a5567d1a11863bfb0e69ee07780f58bb5d9e8c7252786",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446302+01:00"
+      "last_seen": "2026-12-29T07:33:49.255373+01:00"
     },
     {
       "id": "3823340",
@@ -388,9 +388,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "f681581bf779206452634dcf21143ff58076dcef7ede1a0ab6ed1753725ad8e4",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446328+01:00"
+      "last_seen": "2026-12-29T07:33:49.255375+01:00"
     },
     {
       "id": "3823342",
@@ -411,9 +411,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "b0c434278c6b17901a072fe3ed31ecc42c6333f4df398b3ad02bda29679fe312",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446335+01:00"
+      "last_seen": "2026-12-29T07:33:49.255376+01:00"
     },
     {
       "id": "3823343",
@@ -434,9 +434,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "e877f3bd8ea7986514b480da6e43006122aff70219138a9c40243b520c4a8ba6",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446338+01:00"
+      "last_seen": "2026-12-29T07:33:49.255378+01:00"
     },
     {
       "id": "3823263",
@@ -457,9 +457,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "f6ed9301afbc5ae5e5c39c2f9b11b9760ecb7fd42e1ef105b81f7a4a0c501bfc",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446341+01:00"
+      "last_seen": "2026-12-29T07:33:49.255380+01:00"
     },
     {
       "id": "3822434",
@@ -480,9 +480,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7a32f97a48bbc2d210cc6a3f90291745e40ef49966f76ec32455a4ad6e7a2be1",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446345+01:00"
+      "last_seen": "2026-12-29T07:33:49.255382+01:00"
     },
     {
       "id": "3823410",
@@ -503,9 +503,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "f3fb2e975bc3d988a14b7a4644cbfdad7a5a9e1bc460b773d337132c8c5b7371",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446348+01:00"
+      "last_seen": "2026-12-29T07:33:49.255384+01:00"
     },
     {
       "id": "3823372",
@@ -526,9 +526,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "88b98dbef68549b129619faf273d0d4e99b5a097253301480d9c71a61ab6f358",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446351+01:00"
+      "last_seen": "2026-12-29T07:33:49.255386+01:00"
     },
     {
       "id": "3822178",
@@ -549,9 +549,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "512ba80907a5118ed0738aaf72716b028c2f372fb2a52b4e4ca1f5028576f06d",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446354+01:00"
+      "last_seen": "2026-12-29T07:33:49.255388+01:00"
     },
     {
       "id": "3823374",
@@ -572,9 +572,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "2e56bb4fcc15cdcc60a7b0886bf198f63d10d1693d498e94f6b54f2c121b2132",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446357+01:00"
+      "last_seen": "2026-12-29T07:33:49.255389+01:00"
     },
     {
       "id": "3823636",
@@ -595,9 +595,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "424ebacef8065f7e89241c9ddf88f32cd38aac3055c46ef21d0751f97d4f7bbe",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446360+01:00"
+      "last_seen": "2026-12-29T07:33:49.255391+01:00"
     },
     {
       "id": "3822542",
@@ -618,9 +618,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "0b231d257f7c21762dcac9319b7fd13f63589880fd4c0331a2a001cff5adef65",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446363+01:00"
+      "last_seen": "2026-12-29T07:33:49.255392+01:00"
     },
     {
       "id": "3822768",
@@ -641,9 +641,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "29f871844ab471327e11a3e6b25d2156cc65350fe066c9d620019de2377e0704",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446366+01:00"
+      "last_seen": "2026-12-29T07:33:49.255394+01:00"
     },
     {
       "id": "3821858",
@@ -664,9 +664,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "f91eaa998d9ef7b7b4e2785f75872191a79af279cd76d85f6f614f3f9c757d8b",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446369+01:00"
+      "last_seen": "2026-12-29T07:33:49.255396+01:00"
     },
     {
       "id": "3823018",
@@ -687,10 +687,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "9be010a42cbc4070442128b34b533815c2215c865dca0d3c849a92242be8ebcd",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-17T18:57:34.138292+01:00",
-      "last_seen": "2026-12-28T08:10:34.446373+01:00"
+      "last_seen": "2026-12-29T07:33:49.255399+01:00"
     },
     {
       "id": "3821903",
@@ -711,9 +711,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "c8f3b097c1a1d48aa9ab714aff291c31e98aefe60dfa174e148bf13fc8a237cc",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446377+01:00"
+      "last_seen": "2026-12-29T07:33:49.255401+01:00"
     },
     {
       "id": "3822688",
@@ -734,9 +734,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "77d45ca56bb13f9d2dae41e5445702568a956703957c7171b4eca37c19ab94de",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446380+01:00"
+      "last_seen": "2026-12-29T07:33:49.255403+01:00"
     },
     {
       "id": "3822826",
@@ -757,9 +757,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "46288b406610498bd234298b98edc1470ebcde0b30aa0ce433f4f2c61d46f88a",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446383+01:00"
+      "last_seen": "2026-12-29T07:33:49.255404+01:00"
     },
     {
       "id": "3822827",
@@ -780,9 +780,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "1a61319c03d38d0fc248468e594b1beb5e7dc65c561dd0327d3f427a0876f7c4",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446386+01:00"
+      "last_seen": "2026-12-29T07:33:49.255406+01:00"
     },
     {
       "id": "3823573",
@@ -803,9 +803,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "68b3f37ca2b789f1398751cc4290c7a61a8a2154e311c1dbea5003d489a5ecb3",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446389+01:00"
+      "last_seen": "2026-12-29T07:33:49.255407+01:00"
     },
     {
       "id": "3823574",
@@ -826,9 +826,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "68b3f37ca2b789f1398751cc4290c7a61a8a2154e311c1dbea5003d489a5ecb3",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446392+01:00"
+      "last_seen": "2026-12-29T07:33:49.255409+01:00"
     },
     {
       "id": "3823575",
@@ -849,9 +849,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "68b3f37ca2b789f1398751cc4290c7a61a8a2154e311c1dbea5003d489a5ecb3",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446395+01:00"
+      "last_seen": "2026-12-29T07:33:49.255411+01:00"
     },
     {
       "id": "3822475",
@@ -872,9 +872,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "d0353590f2b87a7aab835708e07e6729ee9e339d71c5d683e021b8ece251cdbf",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446398+01:00"
+      "last_seen": "2026-12-29T07:33:49.255413+01:00"
     },
     {
       "id": "3821926",
@@ -895,9 +895,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "09993ed807c4ce588d01a97f1a8c5f477cdc86f738d08b743a720e03c2487ce6",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446401+01:00"
+      "last_seen": "2026-12-29T07:33:49.255415+01:00"
     },
     {
       "id": "3823663",
@@ -918,9 +918,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "d3fb40160a950827da9cfc41000b251cd61306268db5948f2ada4530f7e043ba",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446404+01:00"
+      "last_seen": "2026-12-29T07:33:49.255417+01:00"
     },
     {
       "id": "3823664",
@@ -941,9 +941,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "bb7dee814af91ee38be321150a581fb2a109b5d777ac78365b28236fd2b7735e",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446407+01:00"
+      "last_seen": "2026-12-29T07:33:49.255419+01:00"
     },
     {
       "id": "3823665",
@@ -964,9 +964,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "4a851e9d27ad94f5ea60d9de4ff158dc866fec8538393d987d1f208db45b7165",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446409+01:00"
+      "last_seen": "2026-12-29T07:33:49.255421+01:00"
     },
     {
       "id": "3823617",
@@ -987,9 +987,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ee028573c25e572d27ed733227f2631b093ffe9daf037dd74aafdeca516b5d9c",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446412+01:00"
+      "last_seen": "2026-12-29T07:33:49.255422+01:00"
     },
     {
       "id": "3823618",
@@ -1010,9 +1010,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "2fd17fa2f2597ab005b401e2bfe56bcff253ec7de8cac11194acd92cc5704182",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446415+01:00"
+      "last_seen": "2026-12-29T07:33:49.255424+01:00"
     },
     {
       "id": "3823333",
@@ -1033,9 +1033,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "3c6cb9329b84b5013cc99fb22e220c66a8b58f36696f11f0ffab9e6d7d80d9c3",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446418+01:00"
+      "last_seen": "2026-12-29T07:33:49.255426+01:00"
     },
     {
       "id": "3823632",
@@ -1055,7 +1055,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446421+01:00"
+      "last_seen": "2026-12-29T07:33:49.255427+01:00"
     },
     {
       "id": "3823633",
@@ -1076,9 +1076,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ec6fe09a99577698531915f3c718a6740957d3d6ae99af6088dac65329f0142b",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446424+01:00"
+      "last_seen": "2026-12-29T07:33:49.255430+01:00"
     },
     {
       "id": "3823634",
@@ -1099,9 +1099,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ec6fe09a99577698531915f3c718a6740957d3d6ae99af6088dac65329f0142b",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446427+01:00"
+      "last_seen": "2026-12-29T07:33:49.255431+01:00"
     },
     {
       "id": "3822476",
@@ -1122,9 +1122,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7a27befaeb1d49fac363bbe468c15a4efbbf293ee82c7f9467b18d615bb5f1d0",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446430+01:00"
+      "last_seen": "2026-12-29T07:33:49.255433+01:00"
     },
     {
       "id": "3822404",
@@ -1145,9 +1145,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "5a6d0419467e134dae165b8cabcb0c45e7cb8aa305e03ac7f424262594169ffc",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446433+01:00"
+      "last_seen": "2026-12-29T07:33:49.255434+01:00"
     },
     {
       "id": "3822731",
@@ -1168,9 +1168,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "f5a31e8779363c29a482bbca6011dcfb806f77192424adc3a89f3a3accc5bc78",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446436+01:00"
+      "last_seen": "2026-12-29T07:33:49.255436+01:00"
     },
     {
       "id": "3823344",
@@ -1191,9 +1191,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "e7633a3e557a3416bdeb8053803d31df2af1870619d545b50cf508bbb815b176",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446439+01:00"
+      "last_seen": "2026-12-29T07:33:49.255437+01:00"
     },
     {
       "id": "3823345",
@@ -1214,9 +1214,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "934aa732e0c6a2fb2c81ba4c8d2699f22b1922163bf0665e76aedf53d3a60892",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446442+01:00"
+      "last_seen": "2026-12-29T07:33:49.255439+01:00"
     },
     {
       "id": "3823346",
@@ -1237,9 +1237,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "e14966b45c8a5d83af0be02cc921edecd644f4ecc08321a8546cda65478f6387",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446445+01:00"
+      "last_seen": "2026-12-29T07:33:49.255441+01:00"
     },
     {
       "id": "3823173",
@@ -1260,9 +1260,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "512f7068a0314ce78515922bcf49ae637f0b52db2e8279515f301665f588c458",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446447+01:00"
+      "last_seen": "2026-12-29T07:33:49.255443+01:00"
     },
     {
       "id": "3822489",
@@ -1283,9 +1283,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "b5a01ded6a271a92cbb99f492e9950838f3dff1116fd32b57b5608f2c4358175",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446450+01:00"
+      "last_seen": "2026-12-29T07:33:49.255444+01:00"
     },
     {
       "id": "3822831",
@@ -1306,10 +1306,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "c8357226918a180728f3c2226ed6dc1d52afc18ffc0cd0b97c8ab88de8c0181c",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-17T00:22:24.406215+01:00",
-      "last_seen": "2026-12-28T08:10:34.446453+01:00"
+      "last_seen": "2026-12-29T07:33:49.255446+01:00"
     },
     {
       "id": "3822047",
@@ -1330,10 +1330,10 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "7c0ce5fa1b5b783f940a5b2f70921ba0d3b79bb5ea53d4a89c3920fd323fc598",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T18:22:23.524274+01:00",
-      "last_seen": "2026-12-28T08:10:34.446457+01:00"
+      "last_seen": "2026-12-29T07:33:49.255448+01:00"
     },
     {
       "id": "3822048",
@@ -1354,10 +1354,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "2e2e4cb2e3415f65849c439f2f01498c125e7e63e0b9179aa5451895483074b2",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T18:51:11.250013+01:00",
-      "last_seen": "2026-12-28T08:10:34.446460+01:00"
+      "last_seen": "2026-12-29T07:33:49.255450+01:00"
     },
     {
       "id": "3822710",
@@ -1378,10 +1378,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "73de5a474299279a0f57dd708949c53ee309539cc0a186dc695f32b8106b5312",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-18T11:30:07.562094+01:00",
-      "last_seen": "2026-12-28T08:10:34.446464+01:00"
+      "last_seen": "2026-12-29T07:33:49.255453+01:00"
     },
     {
       "id": "3822830",
@@ -1402,10 +1402,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "1d7937c1e4c507d5dcf2cb8f933ce662bbc99e8927900757ff5e5d55643b65f3",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-17T22:58:13.720408+01:00",
-      "last_seen": "2026-12-28T08:10:34.446467+01:00"
+      "last_seen": "2026-12-29T07:33:49.255455+01:00"
     },
     {
       "id": "3823179",
@@ -1426,9 +1426,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "a5169082de9e628c96c5537c40931ae9de3d88941f94c4a092569f78cd9d61be",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446470+01:00"
+      "last_seen": "2026-12-29T07:33:49.255457+01:00"
     },
     {
       "id": "3822024",
@@ -1449,10 +1449,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "240c8fd6679530e90d7bbfb155e314b36789074b10071089a7390dd3f4866808",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T19:19:17.578761+01:00",
-      "last_seen": "2026-12-28T08:10:34.446472+01:00"
+      "last_seen": "2026-12-29T07:33:49.255459+01:00"
     },
     {
       "id": "3822832",
@@ -1473,10 +1473,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ba12cf0b6ad597d52b679f776ed2fd1274499dd9215971b529b938c53cc2dedf",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-18T21:59:03.403153+01:00",
-      "last_seen": "2026-12-28T08:10:34.446475+01:00"
+      "last_seen": "2026-12-29T07:33:49.255461+01:00"
     },
     {
       "id": "3823466",
@@ -1497,9 +1497,9 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "d618365bec0d08fb951ebe85a1cf02609e1cbc7d39c7ce3770ef231aa7e40957",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446479+01:00"
+      "last_seen": "2026-12-29T07:33:49.255462+01:00"
     },
     {
       "id": "3823467",
@@ -1520,10 +1520,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "f93b4a134a69bb3d406384cf175ccce68811720b63b0b329935d8e1ee1d05755",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T14:19:19.650150+01:00",
-      "last_seen": "2026-12-28T08:10:34.446482+01:00"
+      "last_seen": "2026-12-29T07:33:49.255464+01:00"
     },
     {
       "id": "3823468",
@@ -1544,10 +1544,10 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "1d850843a01f0183c16f8ff756a92cc3437529d696312d36e8c5bef45df9e305",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-22T08:54:06.278084+01:00",
-      "last_seen": "2026-12-28T08:10:34.446485+01:00"
+      "last_seen": "2026-12-29T07:33:49.255466+01:00"
     },
     {
       "id": "3823469",
@@ -1568,10 +1568,10 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "dc62e15c1573094e3145d4eb32dc587fb54e1490e99b297e113c3598f44d9e7d",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-22T08:54:06.278084+01:00",
-      "last_seen": "2026-12-28T08:10:34.446488+01:00"
+      "last_seen": "2026-12-29T07:33:49.255468+01:00"
     },
     {
       "id": "3822286",
@@ -1592,10 +1592,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7ecc2c820d7b26601cb61228e6a4c64067a247e7bfec6715a1a916799a3130b2",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-22T17:13:22.988645+01:00",
-      "last_seen": "2026-12-28T08:10:34.446491+01:00"
+      "last_seen": "2026-12-29T07:33:49.255471+01:00"
     },
     {
       "id": "3823666",
@@ -1616,10 +1616,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "f33c7f7b117ea8dc3a4fecb70b10bf85dd69033dd3ca9553dd7b39bf9736ee81",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T19:19:17.578761+01:00",
-      "last_seen": "2026-12-28T08:10:34.446494+01:00"
+      "last_seen": "2026-12-29T07:33:49.255473+01:00"
     },
     {
       "id": "3823667",
@@ -1640,10 +1640,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "017add152cc30a4c3b0ff88f0edc57fdd88b965bb18f7787de032733bf0c60ec",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-19T19:19:17.578761+01:00",
-      "last_seen": "2026-12-28T08:10:34.446498+01:00"
+      "last_seen": "2026-12-29T07:33:49.255475+01:00"
     },
     {
       "id": "3823668",
@@ -1664,9 +1664,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "c8c756cb05900ad13865444ac0038f0b01e84495309cc8c5eb74b7cb13254681",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446501+01:00"
+      "last_seen": "2026-12-29T07:33:49.255477+01:00"
     },
     {
       "id": "3823669",
@@ -1686,7 +1686,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446503+01:00"
+      "last_seen": "2026-12-29T07:33:49.255479+01:00"
     },
     {
       "id": "3823556",
@@ -1707,9 +1707,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "35633ff2c56e9fce4df6ff6e95cfcfc44a90045729eb1729ef50a0784e515bea",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446507+01:00"
+      "last_seen": "2026-12-29T07:33:49.255480+01:00"
     },
     {
       "id": "3823557",
@@ -1730,9 +1730,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "35633ff2c56e9fce4df6ff6e95cfcfc44a90045729eb1729ef50a0784e515bea",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446510+01:00"
+      "last_seen": "2026-12-29T07:33:49.255482+01:00"
     },
     {
       "id": "3823447",
@@ -1753,10 +1753,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "d58e41e8c5c156737d5fa7e203467ce1a68c62a337039267270ffa2724d0aa34",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T19:34:39.191299+01:00",
-      "last_seen": "2026-12-28T08:10:34.446512+01:00"
+      "last_seen": "2026-12-29T07:33:49.255483+01:00"
     },
     {
       "id": "3822375",
@@ -1777,10 +1777,10 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "4efd185a89f34edf55b38533b08a16596d3b0ad67ec298ccc9867ca583cbd0a6",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T21:30:30.435524+01:00",
-      "last_seen": "2026-12-28T08:10:34.446515+01:00"
+      "last_seen": "2026-12-29T07:33:49.255485+01:00"
     },
     {
       "id": "3822376",
@@ -1801,9 +1801,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "54b59e16e1d8b191bcc970eacda728125a8c2b046094256d0bbb3e902f4bd68c",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446519+01:00"
+      "last_seen": "2026-12-29T07:33:49.255487+01:00"
     },
     {
       "id": "3822305",
@@ -1823,7 +1823,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446521+01:00"
+      "last_seen": "2026-12-29T07:33:49.255488+01:00"
     },
     {
       "id": "3822307",
@@ -1844,10 +1844,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "ca8d8eb2c72f8975dbbfcaa70a350f9d351d9d5b428acf670490d00ad0c93df5",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T19:34:39.191299+01:00",
-      "last_seen": "2026-12-28T08:10:34.446524+01:00"
+      "last_seen": "2026-12-29T07:33:49.255490+01:00"
     },
     {
       "id": "3823304",
@@ -1868,10 +1868,10 @@
       "final_verified": false,
       "status": "Risultato finale pubblicato",
       "board_hash": "5d06f89de1541290b0dc90c894c803f5d3cdb5b3499eb5f9146d062de9ace73e",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T19:34:39.191299+01:00",
-      "last_seen": "2026-12-28T08:10:34.446527+01:00"
+      "last_seen": "2026-12-29T07:33:49.255492+01:00"
     },
     {
       "id": "3822200",
@@ -1892,10 +1892,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "71eca73a342bde70937a9e38de64e76cb15649a32b385c24c96abe354393237f",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-20T20:31:08.342530+01:00",
-      "last_seen": "2026-12-28T08:10:34.446531+01:00"
+      "last_seen": "2026-12-29T07:33:49.255493+01:00"
     },
     {
       "id": "3823555",
@@ -1915,7 +1915,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446533+01:00"
+      "last_seen": "2026-12-29T07:33:49.255495+01:00"
     },
     {
       "id": "3823002",
@@ -1936,10 +1936,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "0c41f6da06d7126c2146a4e89fd5e8c3f28d8dbc8520a99d6cc2d1761c2d4fdb",
-      "board_checked": "2026-12-28T23:34:29.317041+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T17:13:27.503332+01:00",
-      "last_seen": "2026-12-28T08:10:34.446536+01:00"
+      "last_seen": "2026-12-29T07:33:49.255496+01:00"
     },
     {
       "id": "3822161",
@@ -1960,10 +1960,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "6184eb0796af64bd9eff35d823dc55c54e7c480c4554c89819e3d2b113ebd6f7",
-      "board_checked": "2026-12-29T05:30:26.983642+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T00:25:44.866137+01:00",
-      "last_seen": "2026-12-28T08:10:34.446539+01:00"
+      "last_seen": "2026-12-29T07:33:49.255498+01:00"
     },
     {
       "id": "3823122",
@@ -1984,10 +1984,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "65fb201d65efe529e202107ddb96448b80cc651b845003d917c75c0212506be6",
-      "board_checked": "2026-12-29T05:30:26.983642+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-23T20:22:34.161501+01:00",
-      "last_seen": "2026-12-28T08:10:34.446542+01:00"
+      "last_seen": "2026-12-29T07:33:49.255500+01:00"
     },
     {
       "id": "3823514",
@@ -2008,10 +2008,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "91bc647d21e3fbd25c2290df4cc60296f4247b63cb24a6db81f536f6a59c5f2f",
-      "board_checked": "2026-12-29T05:30:26.983642+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-27T20:56:29.610650+01:00",
-      "last_seen": "2026-12-28T08:10:34.446546+01:00"
+      "last_seen": "2026-12-29T07:33:49.255502+01:00"
     },
     {
       "id": "3823302",
@@ -2032,10 +2032,10 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "77076a3b8990c22be4d8585e02d94069c547a0158764d28db2590dfc1abb5ae3",
-      "board_checked": "2026-12-29T05:30:26.983642+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-27T20:11:36.146167+01:00",
-      "last_seen": "2026-12-28T08:10:34.446549+01:00"
+      "last_seen": "2026-12-29T07:33:49.255504+01:00"
     },
     {
       "id": "3823712",
@@ -2052,10 +2052,13 @@
       "category": "A",
       "characteristics": "64 - A - Individuale Imposta A",
       "source": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibgaredettaglio/R/3823712.html",
-      "result": "",
+      "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823712",
       "final_verified": false,
-      "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446551+01:00"
+      "status": "Tabellone disponibile; da verificare",
+      "last_seen": "2026-12-29T07:33:49.255506+01:00",
+      "board_hash": "0881b3f477a51082c94d679e2219a41c8ae3d7d6f084f730965c2fc7776745db",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
+      "board_health": "Raggiungibile"
     },
     {
       "id": "3823595",
@@ -2076,9 +2079,9 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "7c2dd086b42d54493c96c97e70a13ddb11cd9f4dfff933502052a3ca2b666133",
-      "board_checked": "2026-12-28T07:51:59.963239+01:00",
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
       "board_health": "Raggiungibile",
-      "last_seen": "2026-12-28T08:10:34.446554+01:00"
+      "last_seen": "2026-12-29T07:33:49.255508+01:00"
     },
     {
       "id": "3823670",
@@ -2097,11 +2100,11 @@
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823670.html?spec=R&calendario=27",
       "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823670",
       "final_verified": false,
-      "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446557+01:00",
-      "board_health": "Raggiungibile",
+      "status": "Tabellone disponibile; da verificare",
       "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
-      "board_checked": "2026-12-28T18:34:28.540138+01:00"
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
+      "board_health": "Raggiungibile",
+      "last_seen": "2026-12-29T07:33:49.255510+01:00"
     },
     {
       "id": "3823671",
@@ -2120,11 +2123,11 @@
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823671.html?spec=R&calendario=27",
       "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823671",
       "final_verified": false,
-      "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446559+01:00",
-      "board_health": "Raggiungibile",
+      "status": "Tabellone disponibile; da verificare",
       "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
-      "board_checked": "2026-12-28T18:34:28.540138+01:00"
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
+      "board_health": "Raggiungibile",
+      "last_seen": "2026-12-29T07:33:49.255511+01:00"
     },
     {
       "id": "3823672",
@@ -2143,11 +2146,11 @@
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823672.html?spec=R&calendario=27",
       "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823672",
       "final_verified": false,
-      "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446561+01:00",
-      "board_health": "Raggiungibile",
+      "status": "Tabellone disponibile; da verificare",
       "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
-      "board_checked": "2026-12-28T18:34:28.540138+01:00"
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
+      "board_health": "Raggiungibile",
+      "last_seen": "2026-12-29T07:33:49.255513+01:00"
     },
     {
       "id": "3823673",
@@ -2166,11 +2169,11 @@
       "source": "https://www.federbocce.it/lombardia/gare/fibcomitatigaredettaglio/3823673.html?spec=R&calendario=27",
       "result": "https://www.federbocce.it/raffa/calendari/gare-nazionali/fibitabelloni.html?tabellone=3823673",
       "final_verified": false,
-      "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446564+01:00",
-      "board_health": "Raggiungibile",
+      "status": "Tabellone disponibile; da verificare",
       "board_hash": "41b2bc336ef7b414a01e068593e89b980d6b2621c1d3cdcdf8a0671a63d77aac",
-      "board_checked": "2026-12-28T18:34:28.540138+01:00"
+      "board_checked": "2026-12-29T07:14:46.597837+01:00",
+      "board_health": "Raggiungibile",
+      "last_seen": "2026-12-29T07:33:49.255514+01:00"
     },
     {
       "id": "3822999",
@@ -2190,7 +2193,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446566+01:00"
+      "last_seen": "2026-12-29T07:33:49.255515+01:00"
     },
     {
       "id": "3823000",
@@ -2210,7 +2213,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446568+01:00"
+      "last_seen": "2026-12-29T07:33:49.255517+01:00"
     },
     {
       "id": "3823025",
@@ -2230,7 +2233,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446571+01:00"
+      "last_seen": "2026-12-29T07:33:49.255518+01:00"
     },
     {
       "id": "3822703",
@@ -2250,7 +2253,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446573+01:00"
+      "last_seen": "2026-12-29T07:33:49.255519+01:00"
     },
     {
       "id": "3823479",
@@ -2270,7 +2273,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446575+01:00"
+      "last_seen": "2026-12-29T07:33:49.255520+01:00"
     },
     {
       "id": "3823019",
@@ -2290,7 +2293,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446577+01:00"
+      "last_seen": "2026-12-29T07:33:49.255522+01:00"
     },
     {
       "id": "3822261",
@@ -2310,7 +2313,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446580+01:00"
+      "last_seen": "2026-12-29T07:33:49.255523+01:00"
     },
     {
       "id": "3822833",
@@ -2330,7 +2333,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446582+01:00"
+      "last_seen": "2026-12-29T07:33:49.255525+01:00"
     },
     {
       "id": "3822834",
@@ -2350,7 +2353,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446584+01:00"
+      "last_seen": "2026-12-29T07:33:49.255526+01:00"
     },
     {
       "id": "3822835",
@@ -2370,7 +2373,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446586+01:00"
+      "last_seen": "2026-12-29T07:33:49.255527+01:00"
     },
     {
       "id": "3823693",
@@ -2390,7 +2393,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446589+01:00"
+      "last_seen": "2026-12-29T07:33:49.255528+01:00"
     },
     {
       "id": "3823408",
@@ -2410,7 +2413,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446591+01:00"
+      "last_seen": "2026-12-29T07:33:49.255529+01:00"
     },
     {
       "id": "3823675",
@@ -2430,7 +2433,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446593+01:00"
+      "last_seen": "2026-12-29T07:33:49.255531+01:00"
     },
     {
       "id": "3823490",
@@ -2450,7 +2453,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446595+01:00"
+      "last_seen": "2026-12-29T07:33:49.255532+01:00"
     },
     {
       "id": "3823966",
@@ -2470,7 +2473,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446598+01:00"
+      "last_seen": "2026-12-29T07:33:49.255533+01:00"
     },
     {
       "id": "3823694",
@@ -2490,7 +2493,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446600+01:00"
+      "last_seen": "2026-12-29T07:33:49.255535+01:00"
     },
     {
       "id": "3822112",
@@ -2510,7 +2513,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446602+01:00"
+      "last_seen": "2026-12-29T07:33:49.255536+01:00"
     },
     {
       "id": "3823020",
@@ -2530,7 +2533,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446604+01:00"
+      "last_seen": "2026-12-29T07:33:49.255537+01:00"
     },
     {
       "id": "3823978",
@@ -2550,7 +2553,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446607+01:00"
+      "last_seen": "2026-12-29T07:33:49.255538+01:00"
     },
     {
       "id": "3822330",
@@ -2570,7 +2573,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446609+01:00"
+      "last_seen": "2026-12-29T07:33:49.255540+01:00"
     },
     {
       "id": "3822331",
@@ -2590,7 +2593,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446611+01:00"
+      "last_seen": "2026-12-29T07:33:49.255541+01:00"
     },
     {
       "id": "3823780",
@@ -2610,7 +2613,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446613+01:00"
+      "last_seen": "2026-12-29T07:33:49.255542+01:00"
     },
     {
       "id": "3823785",
@@ -2630,7 +2633,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446615+01:00"
+      "last_seen": "2026-12-29T07:33:49.255543+01:00"
     },
     {
       "id": "3823786",
@@ -2650,7 +2653,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446617+01:00"
+      "last_seen": "2026-12-29T07:33:49.255544+01:00"
     },
     {
       "id": "3823864",
@@ -2670,7 +2673,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446620+01:00"
+      "last_seen": "2026-12-29T07:33:49.255546+01:00"
     },
     {
       "id": "3823950",
@@ -2690,7 +2693,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446622+01:00"
+      "last_seen": "2026-12-29T07:33:49.255547+01:00"
     },
     {
       "id": "3823229",
@@ -2710,7 +2713,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446624+01:00"
+      "last_seen": "2026-12-29T07:33:49.255548+01:00"
     },
     {
       "id": "3822649",
@@ -2751,7 +2754,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446627+01:00"
+      "last_seen": "2026-12-29T07:33:49.255550+01:00"
     },
     {
       "id": "3823626",
@@ -2771,7 +2774,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446629+01:00"
+      "last_seen": "2026-12-29T07:33:49.255551+01:00"
     },
     {
       "id": "3823627",
@@ -2791,7 +2794,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446631+01:00"
+      "last_seen": "2026-12-29T07:33:49.255552+01:00"
     },
     {
       "id": "3822705",
@@ -2811,7 +2814,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446633+01:00"
+      "last_seen": "2026-12-29T07:33:49.255554+01:00"
     },
     {
       "id": "3824007",
@@ -2831,7 +2834,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446636+01:00"
+      "last_seen": "2026-12-29T07:33:49.255555+01:00"
     },
     {
       "id": "3824008",
@@ -2851,7 +2854,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446638+01:00"
+      "last_seen": "2026-12-29T07:33:49.255556+01:00"
     },
     {
       "id": "3822065",
@@ -2871,7 +2874,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446640+01:00"
+      "last_seen": "2026-12-29T07:33:49.255557+01:00"
     },
     {
       "id": "3823004",
@@ -2891,7 +2894,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446642+01:00"
+      "last_seen": "2026-12-29T07:33:49.255559+01:00"
     },
     {
       "id": "3823006",
@@ -2911,7 +2914,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446644+01:00"
+      "last_seen": "2026-12-29T07:33:49.255560+01:00"
     },
     {
       "id": "3823005",
@@ -2931,7 +2934,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446647+01:00"
+      "last_seen": "2026-12-29T07:33:49.255561+01:00"
     },
     {
       "id": "3823021",
@@ -2951,7 +2954,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446649+01:00"
+      "last_seen": "2026-12-29T07:33:49.255562+01:00"
     },
     {
       "id": "3821992",
@@ -2971,7 +2974,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446651+01:00"
+      "last_seen": "2026-12-29T07:33:49.255564+01:00"
     },
     {
       "id": "3823859",
@@ -2991,7 +2994,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446653+01:00"
+      "last_seen": "2026-12-29T07:33:49.255565+01:00"
     },
     {
       "id": "3823860",
@@ -3011,7 +3014,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446656+01:00"
+      "last_seen": "2026-12-29T07:33:49.255566+01:00"
     },
     {
       "id": "3822272",
@@ -3031,7 +3034,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446658+01:00"
+      "last_seen": "2026-12-29T07:33:49.255567+01:00"
     },
     {
       "id": "3823997",
@@ -3051,7 +3054,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446660+01:00"
+      "last_seen": "2026-12-29T07:33:49.255569+01:00"
     },
     {
       "id": "3823998",
@@ -3071,7 +3074,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446663+01:00"
+      "last_seen": "2026-12-29T07:33:49.255570+01:00"
     },
     {
       "id": "3823994",
@@ -3091,7 +3094,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446665+01:00"
+      "last_seen": "2026-12-29T07:33:49.255572+01:00"
     },
     {
       "id": "3823902",
@@ -3111,7 +3114,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446668+01:00"
+      "last_seen": "2026-12-29T07:33:49.255573+01:00"
     },
     {
       "id": "3823903",
@@ -3131,7 +3134,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446670+01:00"
+      "last_seen": "2026-12-29T07:33:49.255574+01:00"
     },
     {
       "id": "3822783",
@@ -3151,7 +3154,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446672+01:00"
+      "last_seen": "2026-12-29T07:33:49.255575+01:00"
     },
     {
       "id": "3823365",
@@ -3171,7 +3174,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446675+01:00"
+      "last_seen": "2026-12-29T07:33:49.255576+01:00"
     },
     {
       "id": "3823619",
@@ -3191,7 +3194,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446677+01:00"
+      "last_seen": "2026-12-29T07:33:49.255578+01:00"
     },
     {
       "id": "3823620",
@@ -3211,7 +3214,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446679+01:00"
+      "last_seen": "2026-12-29T07:33:49.255579+01:00"
     },
     {
       "id": "3823803",
@@ -3231,7 +3234,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446681+01:00"
+      "last_seen": "2026-12-29T07:33:49.255580+01:00"
     },
     {
       "id": "3823035",
@@ -3251,7 +3254,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446684+01:00"
+      "last_seen": "2026-12-29T07:33:49.255581+01:00"
     },
     {
       "id": "3823266",
@@ -3271,7 +3274,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446686+01:00"
+      "last_seen": "2026-12-29T07:33:49.255583+01:00"
     },
     {
       "id": "3822704",
@@ -3291,7 +3294,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446688+01:00"
+      "last_seen": "2026-12-29T07:33:49.255584+01:00"
     },
     {
       "id": "3822273",
@@ -3311,7 +3314,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446690+01:00"
+      "last_seen": "2026-12-29T07:33:49.255585+01:00"
     },
     {
       "id": "3822000",
@@ -3331,7 +3334,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446693+01:00"
+      "last_seen": "2026-12-29T07:33:49.255586+01:00"
     },
     {
       "id": "3823022",
@@ -3351,7 +3354,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446695+01:00"
+      "last_seen": "2026-12-29T07:33:49.255588+01:00"
     },
     {
       "id": "3824031",
@@ -3371,7 +3374,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446698+01:00"
+      "last_seen": "2026-12-29T07:33:49.255589+01:00"
     },
     {
       "id": "3824032",
@@ -3391,7 +3394,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446700+01:00"
+      "last_seen": "2026-12-29T07:33:49.255590+01:00"
     },
     {
       "id": "3822651",
@@ -3411,7 +3414,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446703+01:00"
+      "last_seen": "2026-12-29T07:33:49.255591+01:00"
     },
     {
       "id": "3823486",
@@ -3431,7 +3434,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446705+01:00"
+      "last_seen": "2026-12-29T07:33:49.255592+01:00"
     },
     {
       "id": "3823487",
@@ -3451,7 +3454,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446707+01:00"
+      "last_seen": "2026-12-29T07:33:49.255594+01:00"
     },
     {
       "id": "3823999",
@@ -3471,7 +3474,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446709+01:00"
+      "last_seen": "2026-12-29T07:33:49.255595+01:00"
     },
     {
       "id": "3822749",
@@ -3491,7 +3494,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446711+01:00"
+      "last_seen": "2026-12-29T07:33:49.255596+01:00"
     },
     {
       "id": "3822750",
@@ -3511,7 +3514,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446714+01:00"
+      "last_seen": "2026-12-29T07:33:49.255597+01:00"
     },
     {
       "id": "3822711",
@@ -3531,7 +3534,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446716+01:00"
+      "last_seen": "2026-12-29T07:33:49.255599+01:00"
     },
     {
       "id": "3822274",
@@ -3551,7 +3554,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446718+01:00"
+      "last_seen": "2026-12-29T07:33:49.255600+01:00"
     },
     {
       "id": "3823023",
@@ -3571,7 +3574,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446720+01:00"
+      "last_seen": "2026-12-29T07:33:49.255601+01:00"
     },
     {
       "id": "3823861",
@@ -3591,7 +3594,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446723+01:00"
+      "last_seen": "2026-12-29T07:33:49.255602+01:00"
     },
     {
       "id": "3823862",
@@ -3611,7 +3614,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446725+01:00"
+      "last_seen": "2026-12-29T07:33:49.255603+01:00"
     },
     {
       "id": "3823863",
@@ -3631,7 +3634,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446727+01:00"
+      "last_seen": "2026-12-29T07:33:49.255604+01:00"
     },
     {
       "id": "3824028",
@@ -3651,7 +3654,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446729+01:00"
+      "last_seen": "2026-12-29T07:33:49.255606+01:00"
     },
     {
       "id": "3824029",
@@ -3671,7 +3674,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446732+01:00"
+      "last_seen": "2026-12-29T07:33:49.255607+01:00"
     },
     {
       "id": "3824037",
@@ -3691,7 +3694,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446734+01:00"
+      "last_seen": "2026-12-29T07:33:49.255608+01:00"
     },
     {
       "id": "3824038",
@@ -3711,7 +3714,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446736+01:00"
+      "last_seen": "2026-12-29T07:33:49.255610+01:00"
     },
     {
       "id": "3823488",
@@ -3731,7 +3734,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446738+01:00"
+      "last_seen": "2026-12-29T07:33:49.255611+01:00"
     },
     {
       "id": "3823489",
@@ -3751,7 +3754,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446741+01:00"
+      "last_seen": "2026-12-29T07:33:49.255612+01:00"
     },
     {
       "id": "3822765",
@@ -3771,7 +3774,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446743+01:00"
+      "last_seen": "2026-12-29T07:33:49.255613+01:00"
     },
     {
       "id": "3823745",
@@ -3791,7 +3794,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446745+01:00"
+      "last_seen": "2026-12-29T07:33:49.255614+01:00"
     },
     {
       "id": "3823746",
@@ -3811,7 +3814,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446748+01:00"
+      "last_seen": "2026-12-29T07:33:49.255616+01:00"
     },
     {
       "id": "3822992",
@@ -3831,7 +3834,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446750+01:00"
+      "last_seen": "2026-12-29T07:33:49.255617+01:00"
     },
     {
       "id": "3822785",
@@ -3851,7 +3854,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446752+01:00"
+      "last_seen": "2026-12-29T07:33:49.255618+01:00"
     },
     {
       "id": "3823741",
@@ -3871,7 +3874,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446754+01:00"
+      "last_seen": "2026-12-29T07:33:49.255619+01:00"
     },
     {
       "id": "3823743",
@@ -3891,7 +3894,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446757+01:00"
+      "last_seen": "2026-12-29T07:33:49.255621+01:00"
     },
     {
       "id": "3823283",
@@ -3911,7 +3914,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446759+01:00"
+      "last_seen": "2026-12-29T07:33:49.255622+01:00"
     },
     {
       "id": "3823484",
@@ -3931,7 +3934,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446761+01:00"
+      "last_seen": "2026-12-29T07:33:49.255623+01:00"
     },
     {
       "id": "3823388",
@@ -3951,7 +3954,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446763+01:00"
+      "last_seen": "2026-12-29T07:33:49.255624+01:00"
     },
     {
       "id": "3823389",
@@ -3971,7 +3974,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446765+01:00"
+      "last_seen": "2026-12-29T07:33:49.255625+01:00"
     },
     {
       "id": "3823183",
@@ -3991,7 +3994,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446768+01:00"
+      "last_seen": "2026-12-29T07:33:49.255627+01:00"
     },
     {
       "id": "3821987",
@@ -4011,7 +4014,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446770+01:00"
+      "last_seen": "2026-12-29T07:33:49.255628+01:00"
     },
     {
       "id": "3822071",
@@ -4031,7 +4034,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446772+01:00"
+      "last_seen": "2026-12-29T07:33:49.255629+01:00"
     },
     {
       "id": "3822278",
@@ -4051,7 +4054,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446774+01:00"
+      "last_seen": "2026-12-29T07:33:49.255630+01:00"
     },
     {
       "id": "3823995",
@@ -4071,7 +4074,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446777+01:00"
+      "last_seen": "2026-12-29T07:33:49.255631+01:00"
     },
     {
       "id": "3823910",
@@ -4091,7 +4094,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446779+01:00"
+      "last_seen": "2026-12-29T07:33:49.255633+01:00"
     },
     {
       "id": "3823481",
@@ -4132,7 +4135,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446782+01:00"
+      "last_seen": "2026-12-29T07:33:49.255634+01:00"
     },
     {
       "id": "3823425",
@@ -4152,7 +4155,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446784+01:00"
+      "last_seen": "2026-12-29T07:33:49.255635+01:00"
     },
     {
       "id": "3823426",
@@ -4172,7 +4175,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446787+01:00"
+      "last_seen": "2026-12-29T07:33:49.255636+01:00"
     },
     {
       "id": "3823909",
@@ -4192,7 +4195,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446789+01:00"
+      "last_seen": "2026-12-29T07:33:49.255638+01:00"
     },
     {
       "id": "3821997",
@@ -4212,7 +4215,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446791+01:00"
+      "last_seen": "2026-12-29T07:33:49.255639+01:00"
     },
     {
       "id": "3822289",
@@ -4232,7 +4235,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446793+01:00"
+      "last_seen": "2026-12-29T07:33:49.255640+01:00"
     },
     {
       "id": "3823427",
@@ -4252,7 +4255,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446795+01:00"
+      "last_seen": "2026-12-29T07:33:49.255641+01:00"
     },
     {
       "id": "3823428",
@@ -4272,7 +4275,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446798+01:00"
+      "last_seen": "2026-12-29T07:33:49.255642+01:00"
     },
     {
       "id": "3823792",
@@ -4292,7 +4295,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446800+01:00"
+      "last_seen": "2026-12-29T07:33:49.255644+01:00"
     },
     {
       "id": "3823793",
@@ -4312,7 +4315,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446802+01:00"
+      "last_seen": "2026-12-29T07:33:49.255645+01:00"
     },
     {
       "id": "3823794",
@@ -4332,7 +4335,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446805+01:00"
+      "last_seen": "2026-12-29T07:33:49.255646+01:00"
     },
     {
       "id": "3823482",
@@ -4352,7 +4355,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446807+01:00"
+      "last_seen": "2026-12-29T07:33:49.255647+01:00"
     },
     {
       "id": "3823483",
@@ -4372,7 +4375,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446809+01:00"
+      "last_seen": "2026-12-29T07:33:49.255649+01:00"
     },
     {
       "id": "3823946",
@@ -4392,7 +4395,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446812+01:00"
+      "last_seen": "2026-12-29T07:33:49.255650+01:00"
     },
     {
       "id": "3822927",
@@ -4412,7 +4415,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446814+01:00"
+      "last_seen": "2026-12-29T07:33:49.255651+01:00"
     },
     {
       "id": "3822290",
@@ -4432,7 +4435,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446816+01:00"
+      "last_seen": "2026-12-29T07:33:49.255652+01:00"
     },
     {
       "id": "3821875",
@@ -4452,7 +4455,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446818+01:00"
+      "last_seen": "2026-12-29T07:33:49.255653+01:00"
     },
     {
       "id": "3823905",
@@ -4472,7 +4475,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446821+01:00"
+      "last_seen": "2026-12-29T07:33:49.255655+01:00"
     },
     {
       "id": "3822508",
@@ -4492,7 +4495,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446823+01:00"
+      "last_seen": "2026-12-29T07:33:49.255656+01:00"
     },
     {
       "id": "3822443",
@@ -4512,7 +4515,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446826+01:00"
+      "last_seen": "2026-12-29T07:33:49.255657+01:00"
     },
     {
       "id": "3822921",
@@ -4532,7 +4535,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446828+01:00"
+      "last_seen": "2026-12-29T07:33:49.255659+01:00"
     },
     {
       "id": "3823160",
@@ -4552,7 +4555,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446830+01:00"
+      "last_seen": "2026-12-29T07:33:49.255660+01:00"
     },
     {
       "id": "3822770",
@@ -4572,7 +4575,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446832+01:00"
+      "last_seen": "2026-12-29T07:33:49.255661+01:00"
     },
     {
       "id": "3822771",
@@ -4592,7 +4595,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446835+01:00"
+      "last_seen": "2026-12-29T07:33:49.255662+01:00"
     },
     {
       "id": "3822113",
@@ -4612,7 +4615,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446837+01:00"
+      "last_seen": "2026-12-29T07:33:49.255663+01:00"
     },
     {
       "id": "3822291",
@@ -4632,7 +4635,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446839+01:00"
+      "last_seen": "2026-12-29T07:33:49.255665+01:00"
     },
     {
       "id": "3822066",
@@ -4652,7 +4655,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446841+01:00"
+      "last_seen": "2026-12-29T07:33:49.255666+01:00"
     },
     {
       "id": "3822914",
@@ -4672,7 +4675,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446844+01:00"
+      "last_seen": "2026-12-29T07:33:49.255667+01:00"
     },
     {
       "id": "3822747",
@@ -4692,7 +4695,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446846+01:00"
+      "last_seen": "2026-12-29T07:33:49.255669+01:00"
     },
     {
       "id": "3822748",
@@ -4712,7 +4715,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446848+01:00"
+      "last_seen": "2026-12-29T07:33:49.255670+01:00"
     },
     {
       "id": "3821988",
@@ -4732,7 +4735,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446850+01:00"
+      "last_seen": "2026-12-29T07:33:49.255671+01:00"
     },
     {
       "id": "3823262",
@@ -4752,7 +4755,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446852+01:00"
+      "last_seen": "2026-12-29T07:33:49.255672+01:00"
     },
     {
       "id": "3823947",
@@ -4772,7 +4775,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446855+01:00"
+      "last_seen": "2026-12-29T07:33:49.255673+01:00"
     },
     {
       "id": "3823169",
@@ -4792,7 +4795,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446857+01:00"
+      "last_seen": "2026-12-29T07:33:49.255688+01:00"
     },
     {
       "id": "3823319",
@@ -4812,7 +4815,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446859+01:00"
+      "last_seen": "2026-12-29T07:33:49.255690+01:00"
     },
     {
       "id": "3822295",
@@ -4832,7 +4835,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446861+01:00"
+      "last_seen": "2026-12-29T07:33:49.255691+01:00"
     },
     {
       "id": "3822862",
@@ -4852,7 +4855,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446863+01:00"
+      "last_seen": "2026-12-29T07:33:49.255694+01:00"
     },
     {
       "id": "3823927",
@@ -4872,7 +4875,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446866+01:00"
+      "last_seen": "2026-12-29T07:33:49.255696+01:00"
     },
     {
       "id": "3823307",
@@ -4892,7 +4895,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446868+01:00"
+      "last_seen": "2026-12-29T07:33:49.255698+01:00"
     },
     {
       "id": "3822444",
@@ -4912,7 +4915,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446870+01:00"
+      "last_seen": "2026-12-29T07:33:49.255700+01:00"
     },
     {
       "id": "3823161",
@@ -4932,7 +4935,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446873+01:00"
+      "last_seen": "2026-12-29T07:33:49.255701+01:00"
     },
     {
       "id": "3823281",
@@ -4952,7 +4955,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446875+01:00"
+      "last_seen": "2026-12-29T07:33:49.255702+01:00"
     },
     {
       "id": "3822296",
@@ -4972,7 +4975,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446877+01:00"
+      "last_seen": "2026-12-29T07:33:49.255703+01:00"
     },
     {
       "id": "3822234",
@@ -4992,7 +4995,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446879+01:00"
+      "last_seen": "2026-12-29T07:33:49.255705+01:00"
     },
     {
       "id": "3822772",
@@ -5012,7 +5015,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446882+01:00"
+      "last_seen": "2026-12-29T07:33:49.255706+01:00"
     },
     {
       "id": "3822297",
@@ -5032,7 +5035,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446884+01:00"
+      "last_seen": "2026-12-29T07:33:49.255707+01:00"
     },
     {
       "id": "3822654",
@@ -5052,7 +5055,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446886+01:00"
+      "last_seen": "2026-12-29T07:33:49.255708+01:00"
     },
     {
       "id": "3822653",
@@ -5072,7 +5075,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446888+01:00"
+      "last_seen": "2026-12-29T07:33:49.255710+01:00"
     },
     {
       "id": "3822773",
@@ -5092,7 +5095,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446891+01:00"
+      "last_seen": "2026-12-29T07:33:49.255711+01:00"
     },
     {
       "id": "3821990",
@@ -5112,7 +5115,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446893+01:00"
+      "last_seen": "2026-12-29T07:33:49.255712+01:00"
     },
     {
       "id": "3822784",
@@ -5132,7 +5135,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446895+01:00"
+      "last_seen": "2026-12-29T07:33:49.255714+01:00"
     },
     {
       "id": "3822298",
@@ -5152,7 +5155,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446897+01:00"
+      "last_seen": "2026-12-29T07:33:49.255715+01:00"
     },
     {
       "id": "3822774",
@@ -5172,7 +5175,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446900+01:00"
+      "last_seen": "2026-12-29T07:33:49.255716+01:00"
     },
     {
       "id": "3822775",
@@ -5192,7 +5195,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446902+01:00"
+      "last_seen": "2026-12-29T07:33:49.255717+01:00"
     },
     {
       "id": "3822442",
@@ -5212,7 +5215,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446904+01:00"
+      "last_seen": "2026-12-29T07:33:49.255718+01:00"
     },
     {
       "id": "3823249",
@@ -5232,7 +5235,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446907+01:00"
+      "last_seen": "2026-12-29T07:33:49.255720+01:00"
     },
     {
       "id": "3823250",
@@ -5252,7 +5255,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446909+01:00"
+      "last_seen": "2026-12-29T07:33:49.255721+01:00"
     },
     {
       "id": "3823233",
@@ -5272,7 +5275,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446911+01:00"
+      "last_seen": "2026-12-29T07:33:49.255722+01:00"
     },
     {
       "id": "3823513",
@@ -5292,7 +5295,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446913+01:00"
+      "last_seen": "2026-12-29T07:33:49.255723+01:00"
     },
     {
       "id": "3823866",
@@ -5312,7 +5315,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446916+01:00"
+      "last_seen": "2026-12-29T07:33:49.255724+01:00"
     },
     {
       "id": "3823867",
@@ -5332,7 +5335,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446918+01:00"
+      "last_seen": "2026-12-29T07:33:49.255726+01:00"
     },
     {
       "id": "3822299",
@@ -5352,7 +5355,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446920+01:00"
+      "last_seen": "2026-12-29T07:33:49.255727+01:00"
     },
     {
       "id": "3822304",
@@ -5372,7 +5375,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446923+01:00"
+      "last_seen": "2026-12-29T07:33:49.255728+01:00"
     },
     {
       "id": "3823378",
@@ -5392,7 +5395,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446925+01:00"
+      "last_seen": "2026-12-29T07:33:49.255730+01:00"
     },
     {
       "id": "3822776",
@@ -5412,7 +5415,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446927+01:00"
+      "last_seen": "2026-12-29T07:33:49.255731+01:00"
     },
     {
       "id": "3822777",
@@ -5432,7 +5435,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446930+01:00"
+      "last_seen": "2026-12-29T07:33:49.255732+01:00"
     },
     {
       "id": "3822445",
@@ -5452,7 +5455,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446932+01:00"
+      "last_seen": "2026-12-29T07:33:49.255733+01:00"
     },
     {
       "id": "3823830",
@@ -5472,7 +5475,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446934+01:00"
+      "last_seen": "2026-12-29T07:33:49.255734+01:00"
     },
     {
       "id": "3823384",
@@ -5492,7 +5495,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446937+01:00"
+      "last_seen": "2026-12-29T07:33:49.255736+01:00"
     },
     {
       "id": "3823970",
@@ -5512,7 +5515,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446939+01:00"
+      "last_seen": "2026-12-29T07:33:49.255737+01:00"
     },
     {
       "id": "3823524",
@@ -5553,7 +5556,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446941+01:00"
+      "last_seen": "2026-12-29T07:33:49.255738+01:00"
     },
     {
       "id": "3822932",
@@ -5573,7 +5576,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446944+01:00"
+      "last_seen": "2026-12-29T07:33:49.255740+01:00"
     },
     {
       "id": "3822300",
@@ -5593,7 +5596,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446946+01:00"
+      "last_seen": "2026-12-29T07:33:49.255741+01:00"
     },
     {
       "id": "3823387",
@@ -5634,7 +5637,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446948+01:00"
+      "last_seen": "2026-12-29T07:33:49.255742+01:00"
     },
     {
       "id": "3823166",
@@ -5654,7 +5657,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446950+01:00"
+      "last_seen": "2026-12-29T07:33:49.255743+01:00"
     },
     {
       "id": "3823111",
@@ -5674,7 +5677,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446953+01:00"
+      "last_seen": "2026-12-29T07:33:49.255745+01:00"
     },
     {
       "id": "3823112",
@@ -5694,7 +5697,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446955+01:00"
+      "last_seen": "2026-12-29T07:33:49.255746+01:00"
     },
     {
       "id": "3823807",
@@ -5735,7 +5738,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446957+01:00"
+      "last_seen": "2026-12-29T07:33:49.255747+01:00"
     },
     {
       "id": "3823958",
@@ -5755,7 +5758,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446959+01:00"
+      "last_seen": "2026-12-29T07:33:49.255749+01:00"
     },
     {
       "id": "3823959",
@@ -5775,7 +5778,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446962+01:00"
+      "last_seen": "2026-12-29T07:33:49.255750+01:00"
     },
     {
       "id": "3822301",
@@ -5795,7 +5798,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446964+01:00"
+      "last_seen": "2026-12-29T07:33:49.255751+01:00"
     },
     {
       "id": "3823265",
@@ -5815,7 +5818,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446966+01:00"
+      "last_seen": "2026-12-29T07:33:49.255752+01:00"
     },
     {
       "id": "3823674",
@@ -5835,7 +5838,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446969+01:00"
+      "last_seen": "2026-12-29T07:33:49.255754+01:00"
     },
     {
       "id": "3822933",
@@ -5855,7 +5858,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446971+01:00"
+      "last_seen": "2026-12-29T07:33:49.255755+01:00"
     },
     {
       "id": "3822779",
@@ -5875,7 +5878,7 @@
       "result": "",
       "final_verified": false,
       "status": "Tabellone non esposto",
-      "last_seen": "2026-12-28T08:10:34.446973+01:00"
+      "last_seen": "2026-12-29T07:33:49.255756+01:00"
     }
   ],
   "monitor": {
@@ -5952,7 +5955,7 @@
       "Regionale": 126
     },
     "missing_club": 0,
-    "missing_board": 189,
+    "missing_board": 184,
     "missing_place": 0,
     "errors": [],
     "warnings": [],
@@ -5960,22 +5963,22 @@
     "coverage": "da validare"
   },
   "aggiornamenti": {
-    "calendario": "2026-12-28T08:10:34.439648+01:00",
+    "calendario": "2026-12-29T07:33:49.250612+01:00",
     "tentativi": {
       "tabelloni": "2026-12-28 18",
-      "link": "2026-12-28",
-      "calendario": "2026-12-28"
+      "link": "2026-12-29",
+      "calendario": "2026-12-29"
     },
     "tabelloni": "2026-12-28T18:34:28.540138+01:00",
-    "risultati": "2026-12-29T05:30:26.983642+01:00",
-    "link": "2026-12-28T07:51:59.963239+01:00",
-    "ultimo_tentativo": "2026-12-29T05:30:26.983642+01:00",
+    "risultati": "2026-12-29T07:14:46.597837+01:00",
+    "link": "2026-12-29T07:14:46.597837+01:00",
+    "ultimo_tentativo": "2026-12-29T07:14:46.597837+01:00",
     "errori": [],
     "note": [
       "Verifica definitiva della classifica non ancora validata: le gare recenti restano monitorate."
     ],
     "recenti": 4,
-    "tabelloni_controllati": 4,
+    "tabelloni_controllati": 90,
     "variazioni": 0
   }
 }
