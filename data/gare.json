@@ -2008,7 +2008,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "91bc647d21e3fbd25c2290df4cc60296f4247b63cb24a6db81f536f6a59c5f2f",
-      "board_checked": "2026-12-31T22:58:38.261527+01:00",
+      "board_checked": "2026-12-31T23:29:47.973096+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-27T20:56:29.610650+01:00",
       "last_seen": "2026-12-31T08:04:42.882984+01:00"
@@ -2032,7 +2032,7 @@
       "final_verified": false,
       "status": "Tabellone disponibile; da verificare",
       "board_hash": "77076a3b8990c22be4d8585e02d94069c547a0158764d28db2590dfc1abb5ae3",
-      "board_checked": "2026-12-31T22:58:38.261527+01:00",
+      "board_checked": "2026-12-31T23:29:47.973096+01:00",
       "board_health": "Raggiungibile",
       "board_changed": "2026-12-27T20:11:36.146167+01:00",
       "last_seen": "2026-12-31T08:04:42.882987+01:00"
@@ -5986,9 +5986,9 @@
       "calendario": "2026-12-31"
     },
     "tabelloni": "2026-12-31T18:34:18.416748+01:00",
-    "risultati": "2026-12-31T22:58:38.261527+01:00",
+    "risultati": "2026-12-31T23:29:47.973096+01:00",
     "link": "2026-12-31T07:45:27.794358+01:00",
-    "ultimo_tentativo": "2026-12-31T22:58:38.261527+01:00",
+    "ultimo_tentativo": "2026-12-31T23:29:47.973096+01:00",
     "errori": [],
     "note": [
       "Verifica definitiva della classifica non ancora validata: le gare recenti restano monitorate."
